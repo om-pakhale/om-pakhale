@@ -20,7 +20,7 @@
 ## 📌 Technical Focus
 
 - **Academic Track:** B.Tech in Artificial Intelligence & Machine Learning (2028 Batch) at D.K.T.E. Society's Textile & Engineering Institute.
-- **Security Research & Recon:** Independent bug bounty researcher on HackerOne (100% Signal, 100 Reputation), specializing in REST API authorization flaws (BOLA/BAC), OAuth 2.0/JWT logic vulnerabilities, and automated reconnaissance pipelines (`subfinder`, `httpx`, `katana`, `ffuf`, `nuclei`, Burp Suite).
+- **Security Research & Recon:** Independent bug bounty researcher on HackerOne, specializing in REST API authorization flaws (BOLA/BAC), OAuth 2.0/JWT logic vulnerabilities, and automated reconnaissance pipelines (`subfinder`, `httpx`, `katana`, `ffuf`, `nuclei`, Burp Suite).
 - **AI + SecOps Tooling:** Building agentic security workflows (connecting Gemini models to Burp Suite via Model Context Protocol) and decoupled packet-level detection engines.
 - **Technical Writing:** Publishing security architecture post-mortems and vulnerability breakdowns on Medium.
 
